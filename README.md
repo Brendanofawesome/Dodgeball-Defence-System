@@ -135,13 +135,13 @@ You will need a metric machine screw set and a brass threaded insert set.
 ## Electrical   
 Connect microcontrollers to peripherals and update the code to fit your pin assignments.  
 You will probably need a slip ring to pass wires through the yaw axis. There is room for a slip ring in the pitch axis, but our team did not use one.  
-Pick a motor power supply that is low enough to keep your motors and motor drivers happy.  
+Pick a motor power supply that is low enough voltage to keep your motors and motor drivers happy.  
 
 ## Software  
-all our code is located Within [software/Firmware_Targets](/software/Firmware_Targets/)  
+All our code is located within [software/Firmware_Targets](/software/Firmware_Targets/)  
 The Gimbal controller code needs to be configured to compile for the correct axis each time you flash. The settings are in config.h  
 The Flywheel controller code may require a different DSHOT library if you are not using the ESP32C3 microcontroller  
-The main Jetson applictaion is located in [Jetson/demo](software/Firmware_Targets/Jetson/demo/). There you will find a README.md for instructions.  
+The main Jetson application is located in [Jetson/demo](software/Firmware_Targets/Jetson/demo/). There you will find a README.md for instructions.  
 
 ---
 
